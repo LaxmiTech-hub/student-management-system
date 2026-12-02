@@ -10,15 +10,14 @@ def display_students():
     for student in students:
         print(student)
 
-
 def search_student(name):
+    name = name.strip()
+
     for student in students:
-        # BUG: Search is case-sensitive!
         if student["name"].lower() == name.lower():
             return student
 
     return "Student not found"
-
 
 def add_student(student_id, name, course):
     students.append({
