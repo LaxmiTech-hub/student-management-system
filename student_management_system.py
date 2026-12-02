@@ -14,7 +14,7 @@ def display_students():
 def search_student(name):
     for student in students:
         # BUG: Search is case-sensitive!
-        if student["name"] == name:
+        if student["name"].lower() == name.lower():
             return student
 
     return "Student not found"
